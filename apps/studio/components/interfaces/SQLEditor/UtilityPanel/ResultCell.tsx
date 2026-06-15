@@ -16,7 +16,7 @@ export const ResultCell = ({ column, value, onContextMenu, onExpand }: ResultCel
   return (
     <div
       className={cn(
-        'group/cell relative flex items-center h-full font-mono text-xs w-full whitespace-pre',
+        'group/cell relative flex items-center h-full font-mono text-xs w-full whitespace-nowrap overflow-hidden',
         value === null && 'text-foreground-lighter'
       )}
       onContextMenu={(e) => {
